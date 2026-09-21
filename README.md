@@ -1,37 +1,65 @@
-# Personal Portfolio
+# Personal Portfolio - Thoriq Muplih Farikhin
 
-Static website made with HTML, CSS, JS and Bootstrap
+Situs web portofolio pribadi yang menampilkan proyek, sertifikat, dan informasi kontak.
 
-## Table of Contents
+## Technologies
 
-- [Demo](#demo)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Customization](#customization)
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 4
+- Font Awesome 6
+- Particles.js
 
-## Demo
-[Demo](https://ahsankhan26.github.io/personal-portfolio)
+## Features
 
+- Responsive design
+- Dark theme
+- Animated particles background
+- Project showcase
+- Certificate gallery
+- Tech stack display
+- Contact buttons
 
 ## Installation
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ahsankhan26/personal-portfolio.git
+   git clone https://github.com/ThoriqMuplihFarikhin/personalportofolio.git
    ```
+
 2. **Navigate to the project directory:**
    ```bash
-   cd personal-portfolio
+   cd personalportofolio
    ```
 
-## Usage
-Open the `index.html` file in your browser to view the site:
-   ```bash
-   open index.html
-   ```
+3. **Open the site:**
+   - Open `index.html` in your browser, or
+   - Run a local server:
+     ```bash
+     python -m http.server 8000
+     ```
 
-## Customization
+## Deployment
 
-1. **HTML**: Update the content in the `index.html` file to reflect your personal information, projects, and contact details.
-2. **CSS**: Modify the styles in the `style.css` file to change the look and feel of your website.
-3. **JavaScript**: Add interactivity or functionality in the `main.js` file as needed.
+This site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch.
+
+## Structure
+
+```
+personalportofolio/
+├── index.html          # Main HTML file
+├── css/
+│   ├── style.css       # Main styles (Bootstrap template)
+│   └── main.css        # Custom overrides
+├── js/
+│   ├── main.js         # Main JavaScript
+│   └── particles.js    # Particles configuration
+├── images/             # Images and icons
+├── fonts/              # Icon fonts
+└── docs/               # Documentation
+```
+
+## License
+
+Based on Bootstrap template. Original template by [Colorlib](https://colorlib.com).
