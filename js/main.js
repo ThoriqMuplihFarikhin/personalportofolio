@@ -446,6 +446,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const slider = document.querySelector(".tab-slider");
 
   function moveSlider(tab) {
+    if (!slider) return;
     slider.style.transform = `translateX(${tab.offsetLeft - 6}px)`;
     slider.style.width = `${tab.offsetWidth}px`;
   }
