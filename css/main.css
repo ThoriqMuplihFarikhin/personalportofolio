@@ -59,6 +59,68 @@
   background: #e69500;
   border-color: #e69500;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-cta .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  .contact-buttons .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  .portfolio-tabs {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .tab-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  .tech-item {
+    padding: 10px;
+  }
+  
+  .tech-item i {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-cta .btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+  
+  .contact-buttons .btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}
+
+/* ===== FOCUS VISIBLE ===== */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
   gap: 14px;
