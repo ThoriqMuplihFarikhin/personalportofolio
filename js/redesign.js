@@ -266,9 +266,9 @@
         'Dibangun dengan variabel fisika gravitasional kustom dan collision detection untuk kontrol yang responsif.'
       ],
       feats:[
-        {i:'fa-solid fa-gamepad',t:'Mekanik Lompatan',t:'Mekanik lompatan presisi dengan fisika kustom.'},
-        {i:'fa-solid fa-rotate-right',t:'Reset Otomatis',t:'Sistem penentuan skor dan reset otomatis saat gagal.'},
-        {i:'fa-solid fa-palette',t:'Efek Visual',t:'Animasi objek berbasis Scratch Vector.'}
+        {i:'fa-solid fa-gamepad',t:'Mekanik Lompatan',d:'Mekanik lompatan presisi dengan fisika kustom.'},
+        {i:'fa-solid fa-rotate-right',t:'Reset Otomatis',d:'Sistem penentuan skor dan reset otomatis saat gagal.'},
+        {i:'fa-solid fa-palette',t:'Efek Visual',d:'Animasi objek berbasis Scratch Vector.'}
       ],
       meta:[
         ['Untuk','Proyek Pribadi'],
@@ -377,19 +377,19 @@
      ============================================= */
   window.renderDetail=function(slug){
     var p=PROJ.find(function(x){return x.slug===slug});
-    var main=document.querySelector('.dgrid .main');
-    var side=document.querySelector('.dgrid .dside');
+    var main=viewDetail.querySelector('.dgrid .main');
+    var side=viewDetail.querySelector('.dgrid .dside');
     if(!p||!main||!side)return;
 
     document.title=p.title+' — Thoriq Muplih Farikhin';
 
-    var h1=document.querySelector('.dhead h1');
+    var h1=viewDetail.querySelector('.dhead h1');
     if(h1)h1.textContent=p.title;
 
-    var lead=document.querySelector('.dhead .lead');
+    var lead=viewDetail.querySelector('.dhead .lead');
     if(lead)lead.textContent=p.lead;
 
-    var nav=document.querySelector('.dhead nav');
+    var nav=viewDetail.querySelector('.dhead nav');
     if(nav)nav.innerHTML='<a href="#/proyek">Proyek</a><span>›</span>'+esc(p.title);
 
     var mediaHTML=getMediaHTML(p);
